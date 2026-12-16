@@ -1,0 +1,38 @@
+Alex Example
+alex@example.com
+
+Summary
+Frontend engineer with 6 years building React and TypeScript web
+applications, focused on accessible, fast user interfaces. I partner
+with product and design teams to ship customer-facing features,
+measure their impact, and iterate based on usage data and feedback.
+My recent work centers on design systems, performance budgets, and
+raising test coverage so teams can release with confidence.
+
+Experience
+Senior Frontend Engineer, Example Corp (2022 - Present)
+- Led a React migration that cut page load time by 40% for 2 million users
+- Built REST APIs with Node.js serving 500 requests per second
+- Raised unit testing coverage from 35% to 82% with Jest
+- Mentored 4 engineers and ran accessibility audits against WCAG
+- Introduced performance budgets that kept the main bundle under 250 KB
+- Partnered with support to triage and resolve 30+ customer-reported issues
+
+Frontend Engineer, Sample Labs (2019 - 2022)
+- Shipped a design system used by 5 product teams
+- Reduced bundle size by 28% through code splitting
+- Built dashboards in TypeScript and CSS used by 800 internal staff
+- Automated visual regression checks for 120 components in Git workflows
+
+Skills
+React, TypeScript, JavaScript, Node.js, REST APIs, Jest, Git, CSS
+
+Education
+B.S. Computer Science, Example University
+
+Projects
+- Maintained an open-source component gallery with keyboard navigation,
+  documented usage examples, and automated checks for every release,
+  used by contributors to prototype interface patterns before adoption
+  in production applications across several internal product teams.
+  Regular code reviews and pairing sessions support shared ownership.

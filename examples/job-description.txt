@@ -1,0 +1,8 @@
+Senior Frontend Engineer
+
+We are looking for a senior frontend engineer with deep React and
+TypeScript experience. You will build accessible interfaces, consume
+GraphQL and REST APIs, and write unit testing with Jest and Playwright.
+
+Our stack: React, TypeScript, Next.js, GraphQL, AWS, Docker, CI/CD.
+Experience with React Native and design systems is a plus.
